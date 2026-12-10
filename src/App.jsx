@@ -239,7 +239,7 @@ function App() {
             <div className="field"><label>Name of Program / Batch</label><input required value={booking?.program||""} onChange={e=>setBooking({...booking,program:e.target.value})}/></div>
             <div className="field"><label>Training Date</label><input required type="date" value={booking?.date||""} onChange={e=>setBooking({...booking,date:e.target.value})}/></div>
             <div className="field"><label>Coordinator (Auto-Filled)</label><input value={booking?.coordinator||user} readOnly/></div>
-            <div className="field"><label>Override Remark (Optional)</label><textarea rows="2" value={booking?.remark||""} onChange={e=>setBooking({...booking,remark:e.target.value})}/></div>
+            <div className="field"><label>Override Remark (Optional)</label><textarea rows="2" /></div>
           </div>
           <button className="primary submit-book" type="submit">Submit Booking &amp; Update Repository <ArrowRight size={17}/></button>
         </form>
