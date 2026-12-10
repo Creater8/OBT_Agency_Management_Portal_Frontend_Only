@@ -177,7 +177,7 @@ function App() {
           <label>Access Role</label>
           <select name="role" defaultValue="Program Coordinator"><option>Program Coordinator</option><option>DGM HR Oversight</option></select>
           <div className="autostamp"><b>Auto-Stamp Identity</b><span>Automatically logs Sayoni Mazumder upon booking</span></div>
-          <button className="primary full" type="submit">Sign In as Sayoni Mazumder <ArrowRight size={17}/></button>
+          <button className="primary full" type="submit">Sign In<ArrowRight size={17}/></button>
           <div className="demo-hint">Demo sign-in: enter any non-empty ID and password.</div>
         </form>
       </div>
